@@ -15,20 +15,8 @@ export function Techstack() {
                         <span>TypeScript</span>
                     </div>
                     <div className="Teachicon">
-                        <i class="devicon-react-original colored"></i>
-                        <span>React</span>
-                    </div>
-                    <div className="Teachicon">
                         <i class="devicon-java-plain colored"></i>
                         <span>Java</span>
-                    </div>
-                    <div className="Teachicon">
-                        <i class="devicon-express-original colored"></i>
-                        <span>Express.js</span>
-                    </div>
-                    <div className="Teachicon">
-                        <i class="devicon-nodejs-plain colored"></i>
-                        <span>Node.js</span>
                     </div>
                     <div className="Teachicon">
                         <i class="devicon-python-plain colored"></i>
@@ -43,28 +31,32 @@ export function Techstack() {
                         <span>Css</span>
                     </div>
                     <div className="Teachicon">
+                        <i class="devicon-react-original colored"></i>
+                        <span>React</span>
+                    </div>
+                    <div className="Teachicon">
                         <i class="devicon-tailwindcss-original colored"></i>
                         <span>Tailwindcss</span>
                     </div>
                     <div className="Teachicon">
-                        <i class="devicon-postman-plain colored"></i>
-                        <span>Postman</span>
+                        <i class="devicon-nodejs-plain colored"></i>
+                        <span>Node.js</span>
                     </div>
                     <div className="Teachicon">
-                        <i class="devicon-docker-plain colored"></i>
-                        <span>Docker</span>
+                        <i class="devicon-express-original colored"></i>
+                        <span>Express.js</span>
                     </div>
                     <div className="Teachicon">
-                        <i class="devicon-vercel-original colored"></i>
-                        <span>Vercel</span>
+                        <i class="devicon-mysql-original colored"></i>
+                        <span>MySQL</span>
+                    </div>
+                    <div className="Teachicon">
+                        <i class="devicon-postgresql-plain colored"></i>
+                        <span>PostgreSQL</span>
                     </div>
                     <div className="Teachicon">
                         <i class="devicon-mongodb-plain colored"></i>
                         <span>Mongodb</span>
-                    </div>
-                    <div className="Teachicon">
-                        <i class="devicon-mysql-original colored"></i>
-                        <span>Myqsl</span>
                     </div>
                     <div className="Teachicon">
                         <i class="devicon-git-plain colored"></i>
@@ -75,10 +67,21 @@ export function Techstack() {
                         <span>Github</span>
                     </div>
                     <div className="Teachicon">
+                        <i class="devicon-postman-plain colored"></i>
+                        <span>Postman</span>
+                    </div>
+                    <div className="Teachicon">
                         <i class="devicon-linux-plain"></i>
                         <span>linux</span>
                     </div>
-
+                    <div className="Teachicon">
+                        <i class="devicon-docker-plain colored"></i>
+                        <span>Docker</span>
+                    </div>
+                    <div className="Teachicon">
+                        <i class="devicon-vercel-original colored"></i>
+                        <span>Vercel</span>
+                    </div>
                 </div>
             </div>
         </>
