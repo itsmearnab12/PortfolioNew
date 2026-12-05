@@ -1,6 +1,6 @@
 .Techstack {
     display: grid;
-    grid-template-columns: repeat(7, 80px);
+    grid-template-columns: repeat(9, 80px);
     gap: 15px;
     justify-content: center;
 }
