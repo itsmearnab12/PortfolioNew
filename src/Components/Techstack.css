@@ -34,6 +34,10 @@
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
 }
 
+.Teachicon:last-child {
+    grid-column: 5;
+}
+
 .TollsandTech h3 {
     font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;
     text-align: center;
@@ -56,6 +60,10 @@
         grid-template-columns: repeat(4, 80px);
         gap: 10px;
         justify-content: center;
+    }
+
+    .Teachicon:last-child {
+        grid-column: auto;
     }
 
     .Teachicon {
