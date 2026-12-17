@@ -50,8 +50,15 @@
     position: relative;
 }
 
+.timeline-entry {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
 /* Circle (dot) */
-.timeline-item::before {
+.timeline-entry::before {
     content: "";
     position: absolute;
     left: 275px;
@@ -68,7 +75,7 @@
         left: 25px;
     }
 
-    .timeline-item::before {
+    .timeline-entry::before {
         left: 20px;
     }
 
