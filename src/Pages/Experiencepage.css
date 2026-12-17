@@ -8,6 +8,7 @@
     justify-content: center;
     margin-bottom: 150px;
     gap: 50px;
+    flex-direction: column;
 }
 
 .Experiencepage h5 {
@@ -20,11 +21,13 @@
 .Experiencepage h2 {
     margin: 10px;
 }
-.exphead{
+
+.exphead {
     font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;
     margin-left: 200px;
     margin-bottom: 30px;
 }
+
 .techstack {
     margin-bottom: 150px;
 }
@@ -69,11 +72,11 @@
         left: 20px;
     }
 
-    .exphead{
+    .exphead {
         margin: 40px 20px;
     }
 
-    .exphead h2{
+    .exphead h2 {
         font-size: 2rem;
     }
 }

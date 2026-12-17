@@ -1,6 +1,7 @@
 import { Experiencecard } from "../Components/Experiencecard";
 import { Techstack } from "../Components/Techstack";
 import Compylogo from "../assets/compylogo.png"
+import Company2logo from "../assets/Company2logo.jpg"
 import "./Experiencepage.css"
 
 export function ExperiencePage() {
@@ -13,6 +14,15 @@ export function ExperiencePage() {
                 </div>
                 <div className="timeline-item">
                     <div className="experience">
+                        <Experiencecard
+                            image={Company2logo}
+                            role="Full Stack Developer"
+                            cpyname="MaMo Technolabs"
+                            type="Intership"
+                            date="Dec 2026 -  Mar 2027"
+                            desc="Currently working as a Full Stack Developer Intern, gaining hands-on experience in developing web applications, working with frontend and backend technologies, building REST APIs, managing databases, and implementing authentication and authorization. Collaborating with team members to develop scalable, efficient, and user-friendly solutions while strengthening my full-stack development skills."
+                            tech={["React.js", "JavaScript", "Express.js", "Node.js", "MongoDB.js", "PostgreSQL", "REST APIs", "Tailwind.css", "JWT Authentication", "RBAC", "Git", "GitHub", "Postman"]}
+                        />
                         <Experiencecard
                             image={Compylogo}
                             role="Web Developer"
