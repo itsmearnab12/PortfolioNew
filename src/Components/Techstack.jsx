@@ -15,6 +15,10 @@ export function Techstack() {
                         <span>TypeScript</span>
                     </div>
                     <div className="Teachicon">
+                        <i class="devicon-c-original"></i>
+                        <span>C</span>
+                    </div>
+                    <div className="Teachicon">
                         <i class="devicon-java-plain colored"></i>
                         <span>Java</span>
                     </div>
